@@ -41,15 +41,15 @@
   $("uses").innerHTML = C.uses.map(function (u) { return "<li>" + u + "</li>"; }).join("");
 
   /* WhatsApp links */
-  $("rsvp").href = wa("Hello, I will surely attend the " + C.event + " on " + C.dateLabel + ".");
-  $("pledge").href = wa("Hello, I would like to support the " + C.event + ". My pledge: UGX ____ . My name: ____");
-  $("wa").href = wa("Hello, I have a question about the " + C.event + ".");
+  $("rsvp").href = wa("Hello, I must surely attend the " + C.event + " on " + C.dateLabel + ".");
+  $("pledge").href = wa("Hello, I would like to support the " + C.event + ". We can have a call to discuss the amount now.");
+  $("wa").href = wa("Hello, I  need to clarify on something regarding this " + C.event + ".");
 
   /* countdown */
   function tick() {
     var d = when - new Date();
     if (isNaN(d)) { return; }
-    if (d <= 0) { $("count").innerHTML = "<p><b>It is match day. See you at the pitch.</b></p>"; return; }
+    if (d <= 0) { $("count").innerHTML = "<p><b>It is MATCH DAY. See you at the pitch.</b></p>"; return; }
     $("cd").textContent = Math.floor(d / 864e5);
     $("ch").textContent = Math.floor(d % 864e5 / 36e5);
     $("cm").textContent = Math.floor(d % 36e5 / 6e4);
