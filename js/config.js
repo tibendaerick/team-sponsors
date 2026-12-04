@@ -43,7 +43,7 @@ window.INVITE = {
   ],
 
   uses: [
-    "Jerseys, shorts and socks for the Christmas Cup & Nva Mubende football squad",
+    "Jerseys, shorts and socks for the Unity Cup, Nva Mubende football squad and future tournaments.",
     "Referee, first aid, water and refreshments for both teams",
     "Tournament entry fee, transport and match-day meals",
     "Training equipment & player welfare so the team lasts beyond this match",
