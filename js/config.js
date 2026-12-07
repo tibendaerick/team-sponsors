@@ -11,8 +11,8 @@ window.INVITE = {
   away: "Mubende Police F.C",          // change to the confirmed station name
   dateISO: "2026-12-19T15:00:00+03:00", // proposed: Sat 19 Dec 2026, 4:00 PM (East Africa Time)
   dateLabel: "Saturday, 19 December 2026",
-  timeLabel: "2:00 PM",
-  venue: "Kasenyi Playground, Mubende",
+  timeLabel: "2:55 PM",
+  venue: "Kasenyi Playground - Mubende",
   whatsapp: "256766845860",          // digits only, with country code
   email: "tukazane.pdm.sacco@gmail.com",
   entry: "FREE Entry. Everyone welcome.",
