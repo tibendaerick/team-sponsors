@@ -49,7 +49,7 @@
   function tick() {
     var d = when - new Date();
     if (isNaN(d)) { return; }
-    if (d <= 0) { $("count").innerHTML = "<p><b>It is Match day. See you at the pitch.</b></p>"; return; }
+    if (d <= 0) { $("count").innerHTML = "<p><b>It's Time. Check out what your missing at the pitch.</b></p>"; return; }
     $("cd").textContent = Math.floor(d / 864e5);
     $("ch").textContent = Math.floor(d % 864e5 / 36e5);
     $("cm").textContent = Math.floor(d % 36e5 / 6e4);
